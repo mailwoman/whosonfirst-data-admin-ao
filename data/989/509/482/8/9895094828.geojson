@@ -9,7 +9,19 @@
     "geom:bbox":"22.89121,-11.90559,22.89121,-11.90559",
     "geom:latitude":-11.90559,
     "geom:longitude":22.89121,
+    "gn:admin1_code":"MLE",
+    "gn:asciiname":"Moxico Leste Province",
+    "gn:country_code":"AO",
+    "gn:dem":1203,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":13645451,
+    "gn:latitude":-11.90559,
+    "gn:longitude":22.89121,
+    "gn:modification_date":"2026-06-01",
+    "gn:name":"Moxico Leste Province",
     "gn:population":318582,
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"AO",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 13645451 (Moxico Leste Province): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13645451"
+        },
+        {
+            "citation":"GeoNames row 13645451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13645451"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094828,
-    "wof:lastmodified":1795801255,
+    "wof:lastmodified":1795932334,
     "wof:name":"Moxico Leste",
     "wof:parent_id":85632281,
     "wof:placetype":"region",

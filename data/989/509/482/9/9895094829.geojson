@@ -9,7 +9,19 @@
     "geom:bbox":"20.36642,-15.79664,20.36642,-15.79664",
     "geom:latitude":-15.79664,
     "geom:longitude":20.36642,
+    "gn:admin1_code":"CUB",
+    "gn:asciiname":"Cuando Province",
+    "gn:country_code":"AO",
+    "gn:dem":1160,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":13645452,
+    "gn:latitude":-15.79664,
+    "gn:longitude":20.36642,
+    "gn:modification_date":"2026-06-01",
+    "gn:name":"Cuando Province",
     "gn:population":98419,
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"AO",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 13645452 (Cuando Province): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13645452"
+        },
+        {
+            "citation":"GeoNames row 13645452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13645452"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094829,
-    "wof:lastmodified":1795801255,
+    "wof:lastmodified":1795932334,
     "wof:name":"Cuando",
     "wof:parent_id":85632281,
     "wof:placetype":"region",
