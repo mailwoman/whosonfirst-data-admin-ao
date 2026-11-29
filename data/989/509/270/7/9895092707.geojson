@@ -9,7 +9,19 @@
     "geom:bbox":"13.3344,-8.86695,13.3344,-8.86695",
     "geom:latitude":-8.86695,
     "geom:longitude":13.3344,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Mulenvos",
+    "gn:country_code":"AO",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":8307074,
+    "gn:latitude":-8.86695,
+    "gn:longitude":13.3344,
+    "gn:modification_date":"2026-05-12",
+    "gn:name":"Mulenvos",
     "gn:population":882014,
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"AO",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108799895 (Viana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8307074: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8307074"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092707,
-    "wof:lastmodified":1795747194,
+    "wof:lastmodified":1795932334,
     "wof:name":"Mulenvos",
     "wof:parent_id":1108799895,
     "wof:placetype":"locality",
