@@ -9,7 +9,19 @@
     "geom:bbox":"13.44914,-8.69335,13.44914,-8.69335",
     "geom:latitude":-8.69335,
     "geom:longitude":13.44914,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Panguila",
+    "gn:country_code":"AO",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":13631347,
+    "gn:latitude":-8.69335,
+    "gn:longitude":13.44914,
+    "gn:modification_date":"2026-05-12",
+    "gn:name":"Pangu\u00edla",
     "gn:population":158068,
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"AO",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108799945 (Cacuaco), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631347: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631347"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092711,
-    "wof:lastmodified":1795747194,
+    "wof:lastmodified":1795932334,
     "wof:name":"Pangu\u00edla",
     "wof:parent_id":1108799945,
     "wof:placetype":"locality",

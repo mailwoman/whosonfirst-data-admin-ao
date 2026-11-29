@@ -9,7 +9,19 @@
     "geom:bbox":"17.69655,-14.70247,17.69655,-14.70247",
     "geom:latitude":-14.70247,
     "geom:longitude":17.69655,
+    "gn:admin1_code":"CBG",
+    "gn:asciiname":"Cubango Province",
+    "gn:country_code":"AO",
+    "gn:dem":1374,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":13645449,
+    "gn:latitude":-14.70247,
+    "gn:longitude":17.69655,
+    "gn:modification_date":"2026-06-01",
+    "gn:name":"Cubango Province",
     "gn:population":435583,
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"AO",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 13645449 (Cubango Province): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13645449"
+        },
+        {
+            "citation":"GeoNames row 13645449: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13645449"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094827,
-    "wof:lastmodified":1795801255,
+    "wof:lastmodified":1795932334,
     "wof:name":"Cubango",
     "wof:parent_id":85632281,
     "wof:placetype":"region",
