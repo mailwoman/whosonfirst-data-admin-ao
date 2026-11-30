@@ -26,6 +26,12 @@
     "lbl:bbox":"14.73915,-10.01614,14.77915,-9.97614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992158177491: \"b2aee6d3-bd35-4d5d-9fd9-2eeedd433fa7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8536258
+        "gn:id":8536258,
+        "ovtr:id":"b2aee6d3-bd35-4d5d-9fd9-2eeedd433fa7"
     },
     "wof:country":"AO",
     "wof:geomhash":"ff8cfc3b1e3a7cde679ef25540378c6f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259877565,
-    "wof:lastmodified":1566587294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banza de Mussende",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

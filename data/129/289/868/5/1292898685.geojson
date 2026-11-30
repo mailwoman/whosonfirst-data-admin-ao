@@ -26,6 +26,12 @@
     "lbl:bbox":"14.61706,-10.04337,14.65706,-10.00337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156492454094: \"32bcde24-c21a-4a29-88f0-c804bea0a626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3347115
+        "gn:id":3347115,
+        "ovtr:id":"32bcde24-c21a-4a29-88f0-c804bea0a626"
     },
     "wof:country":"AO",
     "wof:geomhash":"d506d1b0981e5c38c44ce6626075b904",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292898685,
-    "wof:lastmodified":1566586055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banza da Munenga",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

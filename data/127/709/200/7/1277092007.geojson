@@ -26,6 +26,12 @@
     "lbl:bbox":"13.30167,-12.62833,13.34167,-12.58833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670931750391: \"85280ecd-3b78-4b28-89fe-58150d07e851\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3371901
+        "gn:id":3371901,
+        "ovtr:id":"85280ecd-3b78-4b28-89fe-58150d07e851"
     },
     "wof:country":"AO",
     "wof:geomhash":"1667e8b95ba3c20079834045364475d1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277092007,
-    "wof:lastmodified":1566586211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Praia do Santo Antonio",
     "wof:parent_id":1108799959,
     "wof:placetype":"locality",

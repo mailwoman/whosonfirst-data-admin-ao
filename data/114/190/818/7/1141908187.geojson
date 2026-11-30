@@ -15,6 +15,13 @@
     "lbl:longitude":22.900039,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 876482: \"Cazombo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/876482"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -199,7 +206,9 @@
         1108799861
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":876482
+    },
     "wof:country":"AO",
     "wof:created":1499130839,
     "wof:geomhash":"6b987c193cf166bf48f7c9d19373c324",
@@ -213,7 +222,7 @@
         }
     ],
     "wof:id":1141908187,
-    "wof:lastmodified":1636502561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cazombo",
     "wof:parent_id":1108799861,
     "wof:placetype":"locality",

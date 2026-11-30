@@ -26,6 +26,12 @@
     "lbl:bbox":"17.19541,-9.70282,17.23541,-9.66282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395823243061: \"8b6274aa-df9c-4e00-b56b-3dfc66f36762\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7785563
+        "gn:id":7785563,
+        "ovtr:id":"8b6274aa-df9c-4e00-b56b-3dfc66f36762"
     },
     "wof:country":"AO",
     "wof:geomhash":"80c74311c2e5dddd12687c449b268f02",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344237079,
-    "wof:lastmodified":1566585864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngonda Mbande e Mahone",
     "wof:parent_id":1108799771,
     "wof:placetype":"locality",

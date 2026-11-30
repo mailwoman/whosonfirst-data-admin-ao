@@ -26,6 +26,12 @@
     "lbl:bbox":"21.00547,-9.12584,21.04547,-9.08584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632110230012: \"74e649b5-a2ac-49e2-83e9-99c3153de87e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":145522
+        "gn:id":145522,
+        "ovtr:id":"74e649b5-a2ac-49e2-83e9-99c3153de87e"
     },
     "wof:country":"AO",
     "wof:geomhash":"abc362edc4ba1230a461996c138d1db8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344120153,
-    "wof:lastmodified":1566585858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sombo Sul",
     "wof:parent_id":1108799909,
     "wof:placetype":"locality",

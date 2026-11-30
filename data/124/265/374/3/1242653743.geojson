@@ -26,6 +26,12 @@
     "lbl:bbox":"19.59014,-9.55973,19.63014,-9.51973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364651856116: \"a4fdffcf-7a51-4d06-adc0-174ac50393c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2240434
+        "gn:id":2240434,
+        "ovtr:id":"a4fdffcf-7a51-4d06-adc0-174ac50393c9"
     },
     "wof:country":"AO",
     "wof:geomhash":"bbd29aeb74b1f87c20c0813ef5dfb6f6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242653743,
-    "wof:lastmodified":1566587148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luangue",
     "wof:parent_id":1108799759,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"14.40885,-10.84486,14.44885,-10.80486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422114830442: \"790cf342-ab30-460a-84d7-2926f5816cfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7888931
+        "gn:id":7888931,
+        "ovtr:id":"790cf342-ab30-460a-84d7-2926f5816cfb"
     },
     "wof:country":"AO",
     "wof:geomhash":"79d1698779c384f0e000d28e952bd069",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293382587,
-    "wof:lastmodified":1566586018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capango",
     "wof:parent_id":1108799827,
     "wof:placetype":"locality",

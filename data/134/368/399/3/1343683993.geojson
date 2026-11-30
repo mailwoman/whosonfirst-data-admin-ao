@@ -26,6 +26,12 @@
     "lbl:bbox":"14.79145,-10.03866,14.83145,-9.99866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045581992940: \"7d379f48-d788-47e4-97be-e567cc3806ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7859203
+        "gn:id":7859203,
+        "ovtr:id":"7d379f48-d788-47e4-97be-e567cc3806ff"
     },
     "wof:country":"AO",
     "wof:geomhash":"17f5647e41e31c27398ab0e3f21d4eb0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343683993,
-    "wof:lastmodified":1566585916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quizumbo do Mucongo",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

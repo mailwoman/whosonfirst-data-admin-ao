@@ -26,6 +26,12 @@
     "lbl:bbox":"15.04403,-10.17908,15.08403,-10.13908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141212737062: \"9bc27981-83f9-462a-95f1-caaef136e1ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7855984
+        "gn:id":7855984,
+        "ovtr:id":"9bc27981-83f9-462a-95f1-caaef136e1ce"
     },
     "wof:country":"AO",
     "wof:geomhash":"8d7e7e4c704ebcf20b1c62fbb6fbb9a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193010803,
-    "wof:lastmodified":1566586567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbalanga",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

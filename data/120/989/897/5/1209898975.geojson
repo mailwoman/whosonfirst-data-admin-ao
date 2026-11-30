@@ -26,6 +26,12 @@
     "lbl:bbox":"15.72019,-7.22113,15.76019,-7.18113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277608521090: \"9d045b3b-3006-4d26-8a7c-6a105317008a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7746017
+        "gn:id":7746017,
+        "ovtr:id":"9d045b3b-3006-4d26-8a7c-6a105317008a"
     },
     "wof:country":"AO",
     "wof:geomhash":"d85319715cd8952b08c9ba9114ef13d6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209898975,
-    "wof:lastmodified":1566586530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quipanzo Mambo",
     "wof:parent_id":1108799617,
     "wof:placetype":"locality",

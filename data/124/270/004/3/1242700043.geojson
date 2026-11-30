@@ -26,6 +26,12 @@
     "lbl:bbox":"14.7866,-10.24851,14.8266,-10.20851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556907778587: \"e51284d0-be81-451b-a337-05bef99b7baa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8307917
+        "gn:id":8307917,
+        "ovtr:id":"e51284d0-be81-451b-a337-05bef99b7baa"
     },
     "wof:country":"AO",
     "wof:geomhash":"d2f97aabb505d90b914cd6b5a700ff5d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242700043,
-    "wof:lastmodified":1566587120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cassangi",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

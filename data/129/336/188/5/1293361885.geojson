@@ -26,6 +26,12 @@
     "lbl:bbox":"18.06788,-9.1886,18.10788,-9.1486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389378828392: \"e4dc3dee-72ac-43e2-9947-7222aa6e93c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7786995
+        "gn:id":7786995,
+        "ovtr:id":"e4dc3dee-72ac-43e2-9947-7222aa6e93c6"
     },
     "wof:country":"AO",
     "wof:geomhash":"25aaf8a3cc904f12e3cbf847b1b01960",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293361885,
-    "wof:lastmodified":1566586025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quissueia",
     "wof:parent_id":1108799797,
     "wof:placetype":"locality",

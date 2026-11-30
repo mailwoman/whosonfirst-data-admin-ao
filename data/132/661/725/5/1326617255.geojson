@@ -26,6 +26,12 @@
     "lbl:bbox":"16.32904,-9.24458,16.36904,-9.20458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233273181946: \"021dc210-ebda-47c7-aec3-ef432694e69b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2239050
+        "gn:id":2239050,
+        "ovtr:id":"021dc210-ebda-47c7-aec3-ef432694e69b"
     },
     "wof:country":"AO",
     "wof:geomhash":"b1cdb85656289cc1bbcbb13d812de65f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326617255,
-    "wof:lastmodified":1566585683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngola Luigi",
     "wof:parent_id":1108799871,
     "wof:placetype":"locality",

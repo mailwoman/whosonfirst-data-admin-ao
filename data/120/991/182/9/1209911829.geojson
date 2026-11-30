@@ -26,6 +26,12 @@
     "lbl:bbox":"14.87018,-9.95337,14.91018,-9.91337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352859904845: \"503f3a74-105b-487e-a506-5429d931a71b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7783985
+        "gn:id":7783985,
+        "ovtr:id":"503f3a74-105b-487e-a506-5429d931a71b"
     },
     "wof:country":"AO",
     "wof:geomhash":"87897616ecd17db27d9ee94ac5f96a1c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209911829,
-    "wof:lastmodified":1566586406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catequele",
     "wof:parent_id":1108799743,
     "wof:placetype":"locality",

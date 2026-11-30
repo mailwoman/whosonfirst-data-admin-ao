@@ -26,6 +26,12 @@
     "lbl:bbox":"14.85303,-14.89413,14.89303,-14.85413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637217239668: \"67dae9ad-9525-4264-a769-9414cc316d42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3351059
+        "gn:id":3351059,
+        "ovtr:id":"67dae9ad-9525-4264-a769-9414cc316d42"
     },
     "wof:country":"AO",
     "wof:geomhash":"65b18d3e4a4d27c4ddd6eded76e2e857",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276969033,
-    "wof:lastmodified":1566586363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calumbinga",
     "wof:parent_id":1108799929,
     "wof:placetype":"locality",

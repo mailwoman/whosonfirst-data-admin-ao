@@ -26,6 +26,12 @@
     "lbl:bbox":"13.74532,-11.98307,13.78532,-11.94307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058413513443: \"768b4958-0d04-494b-be52-bfac7b7999c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3348777
+        "gn:id":3348777,
+        "ovtr:id":"768b4958-0d04-494b-be52-bfac7b7999c1"
     },
     "wof:country":"AO",
     "wof:geomhash":"6ebf3f58a120723e75d5d20b12669c66",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209123845,
-    "wof:lastmodified":1566586449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egito-Praia",
     "wof:parent_id":85632281,
     "wof:placetype":"locality",
